@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Add Product</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial; padding:20px; background:#f0f0f0; }
+    .box { background:#fff; padding:20px; max-width:500px; margin:auto; border-radius:8px; }
+    input, select { width:100%; padding:10px; margin:8px 0; }
+    button { padding:10px 15px; background:#2c7dfa; border:none; color:#fff; cursor:pointer; }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Add Product</h2>
+  <form id="addForm">
+    <input id="name" placeholder="Product Name" required>
+    <input id="price" type="number" placeholder="Price" required>
+    <input id="reviews" type="number" placeholder="Reviews" required>
+    <input id="image" placeholder="Image URL">
+    <select id="category" required>
+      <option value="">Select Category</option>
+      <option>Phones</option>
+      <option>Computers</option>
+      <option>Accessories</option>
+      <option>Laptops</option>
+      <option>Monitors</option>
+      <option>Networking</option>
+      <option>PC Gaming</option>
+    </select>
+    <button>Add</button>
+  </form>
+
+  <h3>Current Products</h3>
+  <div id="currentList"></div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
